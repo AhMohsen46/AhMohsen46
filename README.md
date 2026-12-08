@@ -1,10 +1,13 @@
 Rails engineer with 10+ years in production, based in Cairo.
 
-### Recent open source
+### Open source
 
 - **OpenProject:** fixed two N+1 queries on the projects list, both merged
   - https://github.com/opf/openproject/pull/27684
   - https://github.com/opf/openproject/pull/27685
+- **activerecord-import:** two fixes merged in 2020, for Rails timestamps and for `after_initialize` callbacks during validated imports
+  - https://github.com/zdennis/activerecord-import/pull/691
+  - https://github.com/zdennis/activerecord-import/pull/692
 
 ### What I work on
 
